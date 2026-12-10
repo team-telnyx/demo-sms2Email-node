@@ -11,7 +11,7 @@ const smsRouter = async (req, res) => {
 
 	switch (event.event_type) {
 		case "message.received":
-			// When an SMS Message is Recieved
+			// When an SMS Message is Received
 			sendEmail(event);
 			break;
 		case "message.sent":
